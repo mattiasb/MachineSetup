@@ -128,7 +128,7 @@ dnf_packages_present:
   - python-devel
   - python-pip
   - python3-devel
-  - python3.13
+  - python3.14
   # Issue On F49 Beta. Installed with uv instead.
   # - python3-csvkit
   - ragel
