@@ -339,18 +339,7 @@ gnome_custom_keybindings:
 
 ## Firefox
 
-# TODO: Make a role to set those configuration variables for Firefox that
-#       doesn't seem to sync through the regular channels.
-#
-# Specifically:
-#  - browser.link.open_newwindow = 1
-#  - browser.link.open_newwindow.override.external = 2
-#
-# To force Firefox to sync these, set these to boolean with value true
-# - services.sync.prefs.sync.browser.link.open_newwindow
-# - services.sync.prefs.sync.browser.link.open_newwindow.override.external
-#
-# See: https://support.mozilla.org/en-US/questions/1258193 for the above.
+# TODO: Make a role that runs the `ff` script for me.
 
 ## NewsFlash
 
